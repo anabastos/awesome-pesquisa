@@ -170,6 +170,7 @@
 - [ShareLatex (Legado - Se juntou ao Overleaf)](https://www.sharelatex.com/)
 - [Overleaf - Editor colaborativo online para escrever e compartilhar textos em latex](https://pt.overleaf.com/)
 - [Zotero.org - Ferramenta de citação de pesquisa](https://www.zotero.org/)
+- [HumanPen - Tradução, ajuste de citações e reescrita de documentos; serviço comercial cobrado por créditos](https://humanpen.net/pt)
 - [Torrents Academicos - Cursos e Papers](http://academictorrents.com/)
 - [DEVTUBE - Youtube para videos sobre desenvolvimento](https://dev.tube/)
 - [XOWA - Download da wikipedia inteira](http://xowa.org/)
