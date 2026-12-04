@@ -89,6 +89,7 @@
 - [Fundação Bradesco Online](https://www.ev.org.br/)
 - [{Reprograma} Para Mulheres!](https://reprograma.com.br/)
 - [Harvard Online Courses](https://pll.harvard.edu/catalog/free)
+- [Santander Open Academy](https://app.santanderopenacademy.com/pt-BR/program/search?resourceType=SOA_COURSE&resourceType=LMS_COURSE)
 - [Stanford Online](https://online.stanford.edu/free-courses)
 - [FIAP](https://www.eucapacito.com.br/cursos/?_sft_parceiro_ec=fiap)
 
@@ -171,6 +172,7 @@
 - [Zotero.org - Ferramenta de citação de pesquisa](https://www.zotero.org/)
 - [CiteMe - Gerador de citações acadêmicas](https://citeme.app)
   - Busca em 10+ bases de dados (OpenAlex, PubMed, Semantic Scholar, CrossRef, arXiv, etc.) e formata em 60 estilos curados (ABNT, APA, Vancouver, Harvard, etc.). Gratuito para começar.
+- [HumanPen - Tradução, ajuste de citações e reescrita de documentos; serviço comercial cobrado por créditos](https://humanpen.net/pt)
 - [Torrents Academicos - Cursos e Papers](http://academictorrents.com/)
 - [DEVTUBE - Youtube para videos sobre desenvolvimento](https://dev.tube/)
 - [XOWA - Download da wikipedia inteira](http://xowa.org/)
