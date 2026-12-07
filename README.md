@@ -175,6 +175,7 @@
 - [HumanPen - Tradução, ajuste de citações e reescrita de documentos; serviço comercial cobrado por créditos](https://humanpen.net/pt)
 - [Torrents Academicos - Cursos e Papers](http://academictorrents.com/)
 - [DEVTUBE - Youtube para videos sobre desenvolvimento](https://dev.tube/)
+- [GetYouTubeTranscript - Transcrição de vídeos do YouTube a partir do link, com resumo por IA, para estudar e citar aulas e palestras; serviço comercial cobrado por créditos](https://getyoutubetranscript.com/pt-BR/youtube-transcript-generator)
 - [XOWA - Download da wikipedia inteira](http://xowa.org/)
 - [Vertex42 - Templates de excel](https://www.vertex42.com/)
 - [Cheatography - Sheetcheats para referencia](https://www.cheatography.com/)
