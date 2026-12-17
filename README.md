@@ -173,6 +173,8 @@
 - [CiteMe - Gerador de citações acadêmicas](https://citeme.app)
   - Busca em 10+ bases de dados (OpenAlex, PubMed, Semantic Scholar, CrossRef, arXiv, etc.) e formata em 60 estilos curados (ABNT, APA, Vancouver, Harvard, etc.). Gratuito para começar.
 - [HumanPen - Tradução, ajuste de citações e reescrita de documentos; serviço comercial cobrado por créditos](https://humanpen.net/pt)
+- [Health Vietnam - Guias médicos baseados em evidências, hubs ICD-10 / WHO ATC, calculadoras clínicas e servidor MCP remoto](https://github.com/healthvietnam/healthvietnam.com)
+  - Portal gratuito e aberto (CC BY 4.0) em 15 idiomas (incluindo português), com 5 skills para agentes (`SKILL.md`), metodologia de 41 calculadoras clínicas e endpoint MCP remoto sem autenticação (`https://healthvietnam.com/mcp`).
 - [Torrents Academicos - Cursos e Papers](http://academictorrents.com/)
 - [DEVTUBE - Youtube para videos sobre desenvolvimento](https://dev.tube/)
 - [XOWA - Download da wikipedia inteira](http://xowa.org/)
