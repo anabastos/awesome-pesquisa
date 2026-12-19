@@ -173,6 +173,8 @@
 - [CiteMe - Gerador de citações acadêmicas](https://citeme.app)
   - Busca em 10+ bases de dados (OpenAlex, PubMed, Semantic Scholar, CrossRef, arXiv, etc.) e formata em 60 estilos curados (ABNT, APA, Vancouver, Harvard, etc.). Gratuito para começar.
 - [HumanPen - Tradução, ajuste de citações e reescrita de documentos; serviço comercial cobrado por créditos](https://humanpen.net/pt)
+- [Alfred Scholar - Workspace acadêmico de revisão de literatura e escrita científica em LaTeX](https://www.alfredscholar.com/)
+  - Busca integrada no Semantic Scholar, Crossref e arXiv, respostas com citações verificadas e importação/exportação em BibTeX e RIS. Plano gratuito permanente disponível.
 - [Torrents Academicos - Cursos e Papers](http://academictorrents.com/)
 - [DEVTUBE - Youtube para videos sobre desenvolvimento](https://dev.tube/)
 - [XOWA - Download da wikipedia inteira](http://xowa.org/)
