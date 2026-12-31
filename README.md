@@ -173,6 +173,8 @@
 - [CiteMe - Gerador de citações acadêmicas](https://citeme.app)
   - Busca em 10+ bases de dados (OpenAlex, PubMed, Semantic Scholar, CrossRef, arXiv, etc.) e formata em 60 estilos curados (ABNT, APA, Vancouver, Harvard, etc.). Gratuito para começar.
 - [HumanPen - Tradução, ajuste de citações e reescrita de documentos; serviço comercial cobrado por créditos](https://humanpen.net/pt)
+- [mituan Manuscript Tracker - Extensão para Chrome/Edge que acompanha o status de artigos submetidos a periódicos](https://tracker.eonmaze.com/)
+  - Você faz login uma vez no sistema de submissão (ScholarOne, Editorial Manager, Elsevier, Springer Nature, MDPI, OpenReview etc.) e a extensão consulta o status periodicamente e avisa quando ele muda. Gratuita, sem cadastro, funciona no próprio navegador.
 - [Torrents Academicos - Cursos e Papers](http://academictorrents.com/)
 - [DEVTUBE - Youtube para videos sobre desenvolvimento](https://dev.tube/)
 - [XOWA - Download da wikipedia inteira](http://xowa.org/)
